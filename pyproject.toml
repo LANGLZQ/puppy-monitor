@@ -1,0 +1,6 @@
+[project]
+name = "puppy-monitor"
+version = "1.2.0"
+description = "只读系统监控：CPU/内存/磁盘/网络/进程/历史曲线/告警（无广告）"
+requires-python = ">=3.9"
+dependencies = []
